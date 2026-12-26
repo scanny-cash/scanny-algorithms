@@ -16,7 +16,7 @@ dependencies = [
 [project.optional-dependencies]
 # TabPFN 6 imports dataframe helpers removed in scikit-learn 1.10.
 tabpfn = ["tabpfn==6.4.1", "scikit-learn>=1.9.1,<1.10"]
-dev = ["pytest>=8,<10", "ruff>=0.17.8,<1"]
+dev = ["pytest>=9.2.0,<10", "ruff>=0.17.8,<1"]
 
 [build-system]
 requires = ["setuptools>=75"]
