@@ -3,7 +3,7 @@ name = "scanny-trader-ml"
 version = "0.1.0"
 requires-python = ">=3.11,<3.13"
 dependencies = [
-  "catboost>=1.2.8,<2",
+  "catboost>=1.2.10,<2",
   "fastapi>=0.115,<1",
   "httpx>=0.28,<1",
   "joblib>=1.4,<2",
